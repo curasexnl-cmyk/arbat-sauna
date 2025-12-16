@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Приватная премиум-сауна · Арбат</title>
+  <meta name="description" content="Приватная сауна премиум-класса в районе Арбат. Конфиденциальный отдых. Запись в мессенджере.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body{margin:0;font-family:Arial,sans-serif;background:#070707;color:#fff}
+    .hero{padding:70px 20px;text-align:center}
+    h1{font-size:42px;margin-bottom:10px}
+    .sub{font-size:18px;opacity:.85;margin-bottom:25px}
+    .btn{display:inline-block;padding:14px 22px;background:#c8a24a;color:#000;
+         text-decoration:none;border-radius:8px;font-weight:700}
+    .section{padding:50px 20px;border-top:1px solid #222}
+    .wrap{max-width:1000px;margin:auto}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+    .card{background:#111;padding:18px;border-radius:10px}
+    footer{padding:30px;text-align:center;opacity:.6;font-size:14px}
+  </style>
+</head>
+<body>
+
+<section class="hero">
+  <h1>Приватная премиум-сауна · Арбат</h1>
+  <div class="sub">Конфиденциально · По записи · Центр Москвы</div>
+  <a href="https://t.me/USERNAME" class="btn">💬 Записаться в Telegram</a>
+</section>
+
+<section class="section wrap">
+  <h2>Формат отдыха</h2>
+  <div class="grid">
+    <div class="card">Приватная сауна</div>
+    <div class="card">Зона релакса</div>
+    <div class="card">Индивидуальный сервис</div>
+    <div class="card">Премиальная атмосфера</div>
+  </div>
+</section>
+
+<section class="section wrap">
+  <h2>Почему Арбат</h2>
+  <div class="grid">
+    <div class="card">Центр города</div>
+    <div class="card">Полная анонимность</div>
+    <div class="card">Без ожиданий</div>
+    <div class="card">Запись в мессенджере</div>
+  </div>
+</section>
+
+<footer>
+  © Приватный отдых · Москва
+</footer>
+
+</body>
+</html>
